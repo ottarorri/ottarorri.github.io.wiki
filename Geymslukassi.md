@@ -10,3 +10,5 @@ Við notuðum inkscape mest til að búa til kassan og svo downloaduðum við la
 
 ### SVG mynd af hönnun
 
+![](https://github.com/ottarorri/ottarorri.github.io/blob/master/VerkSkýrslaMyndir/ottar%20orri%20laserbox.pdf)
+https://github.com/ottarorri/ottarorri.github.io/blob/master/VerkSkýrslaMyndir/ottar%20orri%20laserbox.pdf

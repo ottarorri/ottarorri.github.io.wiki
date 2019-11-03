@@ -12,3 +12,4 @@ Við notuðum inkscape mest til að búa til kassan og svo downloaduðum við la
 
 ![](https://github.com/ottarorri/ottarorri.github.io/blob/master/VerkSkýrslaMyndir/ottar%20orri%20laserbox.pdf)
 https://github.com/ottarorri/ottarorri.github.io/blob/master/VerkSkýrslaMyndir/ottar%20orri%20laserbox.pdf
+![](ottarorri.github.io/VerkSkýrslaMyndir/ottar orri laserbox.pdf)

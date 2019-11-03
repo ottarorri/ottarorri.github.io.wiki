@@ -1,4 +1,4 @@
-# Arduino box Skýrsla Óttar Orri
+# Verkefni 3.1 Arduino box Skýrsla Óttar Orri
 ### Tilgangur og notkun:
 
 tilgangurinn með arduino case-inu er til að passa uppá að arduino brettið skemmist ekki og einnig er það mikið flottara að hafa case utan um arduino brettið.

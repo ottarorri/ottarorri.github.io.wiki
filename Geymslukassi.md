@@ -2,7 +2,7 @@
 
 ### Tilgangur og notkun
 
-heldur hlutunum inní öruggum og lítur mjög vel út þegar maður brennur alskonar myndir á boxið eins og flestir gerðu
+heldur hlutunum inní öruggum og lítur mjög vel út þegar maður brennur allskonar myndir á boxið eins og flestir gerðu
 
 ### Verkferlið
 

@@ -25,3 +25,5 @@ Við notuðum tölvurnar í tækniskólanum og vorum mest megnið bara í Tinker
 https://www.tinkercad.com/things/4d2idTw3x0v-ottar-orri-arduino-box
 
 ### Ljósmynd af 3D prentaðri lokaafurð
+
+![](ottarorri.github.io/VerkSkýrslaMyndir/20191106_135138.jpg)

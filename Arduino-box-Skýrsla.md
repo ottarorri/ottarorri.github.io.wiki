@@ -14,6 +14,7 @@ Helstu vandamál sem þurfti að vera leyst var hvernig maður átti að gera g�
 
 ![](https://github.com/ottarorri/ottarorri.github.io/blob/master/VerkSkýrslaMyndir/tinkercad%20arduino%20lok.PNG)
 
+![](https://csg.tinkercad.com/things/4d2idTw3x0v/t725.png?rev=1571303734075918478&s=00fabd001da6500b036bfdb86e677985&v=1)
 
 ### Verkferlið
 
@@ -24,4 +25,3 @@ Við notuðum tölvurnar í tækniskólanum og vorum mest megnið bara í Tinker
 https://www.tinkercad.com/things/4d2idTw3x0v-ottar-orri-arduino-box
 
 ### Ljósmynd af 3D prentaðri lokaafurð
-![](https://csg.tinkercad.com/things/4d2idTw3x0v/t725.png?rev=1571303734075918478&s=00fabd001da6500b036bfdb86e677985&v=1)

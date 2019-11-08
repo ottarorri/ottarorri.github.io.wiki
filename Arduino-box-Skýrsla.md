@@ -27,3 +27,6 @@ https://www.tinkercad.com/things/4d2idTw3x0v-ottar-orri-arduino-box
 ### Ljósmynd af 3D prentaðri lokaafurð
 
 ![](https://github.com/ottarorri/ottarorri.github.io/blob/master/VerkSk%C3%BDrslaMyndir/20191106_135138.jpg)
+
+## Myndband af arduino inní case-inu
+[arduino í case-i](https://streamable.com/ocfab)

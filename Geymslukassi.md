@@ -15,3 +15,6 @@ Við notuðum inkscape mest til að búa til kassan og svo downloaduðum við la
 ### Ljósmynd af lokafurð
 ![](https://github.com/ottarorri/ottarorri.github.io/blob/master/VerkSk%C3%BDrslaMyndir/20191121_110657.jpg)
 
+### með íhlutum í
+![](https://github.com/ottarorri/ottarorri.github.io/blob/master/VerkSk%C3%BDrslaMyndir/20191121_111918.jpg)
+
